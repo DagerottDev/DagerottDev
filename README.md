@@ -1,14 +1,12 @@
 # Hi, I'm Rajveer Sharma 👋
 
-**DagerottDev · Software engineering, finance research, and developer tools**
-
-I’m an SDE-II in iOS engineering at Tata CLiQ. I build open-source finance research software and developer tools, with a long-term interest in finance and fintech.
+I’m an SDE-II in iOS engineering at Tata CLiQ. I build open-source tools for options research, mobile development, and personal knowledge, with a long-term interest in finance and fintech.
 
 ## Featured projects
 
 ### [Option Analytics Platform](https://github.com/DagerottDev/AnalyticsPlateform)
 
-A self-hosted workspace for Indian options research: option chains, Greeks, volatility analysis, strategy payoffs, and historical replay. Built with Next.js, TypeScript, Python/FastAPI, and PostgreSQL, with Fyers and Dhan integrations. **MIT-licensed source release (v0.1.1).** Single-account workspace; broker coverage varies. Live broker connectivity, real orders, and production deployment are outside the release checks.
+A self-hosted workspace for Indian options research: option chains, Greeks, volatility analysis, strategy payoffs, and historical replay. Built with Next.js, TypeScript, Python/FastAPI, and PostgreSQL, with Fyers and Dhan integrations. **MIT-licensed source release (v0.1.1), with security fixes.** Single-account workspace; broker coverage varies. Live broker connectivity, real orders, and production deployment are outside the release checks.
 
 [Source and setup](https://github.com/DagerottDev/AnalyticsPlateform) · [Source release](https://github.com/DagerottDev/AnalyticsPlateform/releases/tag/v0.1.1)
 
@@ -22,7 +20,7 @@ A native iOS motorcycle companion for navigation, fuel, maintenance, expenses, a
 
 Turn public YouTube playlists into searchable Obsidian notes with metadata, transcripts, and playlist indexes. Optional AI summaries; repeat syncs preserve existing video notes.
 
-[Install from Obsidian Community Plugins](https://obsidian.md/plugins?id=youtube-playlist-sync) · [Source](https://github.com/DagerottDev/Youtube_Obsidian_Sync)
+[Install from Obsidian Community Plugins](https://obsidian.md/plugins?id=youtube-playlist-sync) · [Source](https://github.com/DagerottDev/Youtube_Obsidian_Sync) · [Release 0.4.1](https://github.com/DagerottDev/Youtube_Obsidian_Sync/releases/tag/0.4.1)
 
 ### [SimulatorApiFlow](https://github.com/DagerottDev/SimulatorApiFlow)
 
@@ -30,7 +28,7 @@ A local-first API debugger with a browser workspace for capturing and inspecting
 
 [Source](https://github.com/DagerottDev/SimulatorApiFlow) · [Usage guide](https://github.com/DagerottDev/SimulatorApiFlow/blob/main/docs/USAGE.md)
 
-Also building [RecallForge](https://github.com/DagerottDev/RecallForge), an offline-first study workspace for question packs, exams, daily revision, and progress tracking. [Open the live app](https://dagerottdev.github.io/RecallForge/).
+Also building [RecallForge](https://github.com/DagerottDev/RecallForge), an offline-first study workspace for question packs, exams, daily revision, and progress tracking. [Open the live app](https://dagerottdev.github.io/RecallForge/) · [Release v2.1.1](https://github.com/DagerottDev/RecallForge/releases/tag/v2.1.1).
 
 ## Tech stack
 
